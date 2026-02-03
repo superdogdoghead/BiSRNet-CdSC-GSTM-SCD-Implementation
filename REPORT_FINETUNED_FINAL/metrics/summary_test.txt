@@ -1,0 +1,7 @@
+split: test
+Fscd: 63.89
+mIoU(2-class): 72.83
+Sek: 23.2447
+OA: 87.91
+mean IoU(7-class): 49.89
+mean IoU(no0): 43.53

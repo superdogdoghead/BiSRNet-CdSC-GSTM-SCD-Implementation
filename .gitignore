@@ -1,0 +1,25 @@
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+
+# 忽略所有模型权重文件 (防止上传失败)
+*.pth
+*.pt
+checkpoints/
+checkpoints_refined/
+
+# 忽略数据集图片
+/SECOND_train_set/
+/TEST_DIR/
+*.png
+*.jpg
+
+# 忽略训练日志和结果图
+logs/
+results/
+TEST_REPORT_*/
+
+# 忽略编译产生的临时文件
+build/
+dist/
+*.egg-info/
